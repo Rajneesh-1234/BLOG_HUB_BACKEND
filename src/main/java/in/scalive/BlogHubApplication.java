@@ -9,5 +9,4 @@ public class BlogHubApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(BlogHubApplication.class, args);
 	}
-
 }
